@@ -60,6 +60,7 @@ export const MENU_ITEMS_BY_CATEGORY = {
     { id: 'su-xing-coffee', label: '(手沖) 蘇幸咖啡', sub: '(Pour Over) Su Xing coffee', price: 180 },
     { id: 'coconut-coffee', label: '椰子咖啡', sub: 'coconut coffee', price: 150 },
     { id: 'pay-cha', label: '焙茶拿鐵', sub: 'Houjicha Latte', price: 180 },
+    { id: 'thai-latte', label: '泰奶拿鐵', sub: 'Thai Latte', price: 180 },
   ],
   '茶 / 果汁 / 無咖啡因飲品': [
     { id: 'iced-green-tea', label: '(冰) 綠茶', sub: '(Iced) Green Tea', price: 80 },
